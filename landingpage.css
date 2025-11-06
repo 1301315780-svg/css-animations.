@@ -13,6 +13,14 @@ body {
     height: 100vh;
     /* Add flex properties to align left and center vertically */
 }
+@keyframes slide-in {
+    0% {
+        transform: translateX(-100%);
+    }
+    100% {
+        transform: translateX(0%);
+    }
+}
 
 h1 {
     font-size: 140px;
@@ -21,16 +29,26 @@ h1 {
 
 #heading1 {
     /* Add slide-in animation */
+    animation: slide-in 1s;
+    transform: translateX(-100%);
     
 }
 
 #heading2 {
     /* Add slide-in animation after delay */
+    animation: slide-in 1s;
+    aniamtion-delay: 1s;
+    transform: translateX(-100%);
+    animation-fill-mode: forwards;
     
 }
 
 #heading3 {
     /* Add slide-in animation after dealy */
+    animation: slide-in 1s;
+    aniamtion-delay: 2s;
+    transform: translateX(-100%);
+    animation-fill-mode: forwards;
     
 }
 
